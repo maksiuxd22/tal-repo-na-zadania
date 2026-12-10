@@ -1,0 +1,4 @@
+palindromy: ['ooo', 'ooo', 'ooo', '***']
+kwadraty: [(2, 2)]
+maksimum: 26 ***
+suma: 26 ***
